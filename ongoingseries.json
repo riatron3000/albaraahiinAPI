@@ -102,6 +102,30 @@
               "title": "Darsi 16",
               "audio_url": "https://pub-ae61cc789e7d4d6ea200cf504eaf50c0.r2.dev/KhalqiAfcaal16.m4a",
               "publishedAt": "2026-11-20"
+            },
+            {
+              "id": 17,
+              "title": "Darsi 17",
+              "audio_url": "https://pub-ae61cc789e7d4d6ea200cf504eaf50c0.r2.dev/KhalqiAfcaal17.m4a",
+              "publishedAt": "2026-11-22"
+            },
+            {
+              "id": 18,
+              "title": "Darsi 18",
+              "audio_url": "https://pub-ae61cc789e7d4d6ea200cf504eaf50c0.r2.dev/KhalqiAfcaal18.m4a",
+              "publishedAt": "2026-11-23"
+            },
+            {
+              "id": 19,
+              "title": "Darsi 19",
+              "audio_url": "https://pub-ae61cc789e7d4d6ea200cf504eaf50c0.r2.dev/KhalqiAfcaal19.m4a",
+              "publishedAt": "2026-11-27"
+            },
+            {
+              "id": 20,
+              "title": "Darsi 20",
+              "audio_url": "https://pub-ae61cc789e7d4d6ea200cf504eaf50c0.r2.dev/KhalqiAfcaal20.m4a",
+              "publishedAt": "2026-11-29"
             }
           ]
         }

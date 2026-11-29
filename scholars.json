@@ -673,22 +673,26 @@
             {
               "id": 1,
               "title": "Darsi 1",
-              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/01%20-%20Alfiyatu%20Ibn%20Maalik.mp3"
+              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/01%20-%20Alfiyatu%20Ibn%20Maalik.mp3",
+              "seekTo": 33
             },
             {
               "id": 2,
               "title": "Darsi 2",
-              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/02%20-%20Alfiyatu%20Ibn%20Maalik.mp3"
+              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/02%20-%20Alfiyatu%20Ibn%20Maalik.mp3",
+              "seekTo": 15
             },
             {
               "id": 3,
               "title": "Darsi 3",
-              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/03%20-%20Alfiyatu%20Ibn%20Maalik.mp3"
+              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/03%20-%20Alfiyatu%20Ibn%20Maalik.mp3",
+              "seekTo": 15
             },
             {
               "id": 4,
               "title": "Darsi 4",
-              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/04%20-%20Alfiyatu%20Ibn%20Maalik.mp3"
+              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/04%20-%20Alfiyatu%20Ibn%20Maalik.mp3",
+              "seekTo": 14
             },
             {
               "id": 5,
@@ -698,17 +702,20 @@
             {
               "id": 6,
               "title": "Darsi 6",
-              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/06%20-%20Alfiyatu%20Ibn%20Maalik.mp3"
+              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/06%20-%20Alfiyatu%20Ibn%20Maalik.mp3",
+              "seekTo": 12
             },
             {
               "id": 7,
               "title": "Darsi 7",
-              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/07%20-%20Alfiyatu%20Ibn%20Maalik.mp3"
+              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/07%20-%20Alfiyatu%20Ibn%20Maalik.mp3",
+              "seekTo": 14
             },
             {
               "id": 8,
               "title": "Darsi 8",
-              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/08%20-%20Alfiyatu%20Ibn%20Maalik.mp3"
+              "audio_url": "https://hanuun.net/media/media/alfiyatu%20Malik/1/08%20-%20Alfiyatu%20Ibn%20Maalik.mp3",
+              "seekTo": 18
             },
             {
               "id": 9,
